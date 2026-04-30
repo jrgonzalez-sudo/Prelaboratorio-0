@@ -1,0 +1,11 @@
+Prelaboratorio 0
+Investigar diferencia entre software y hardware
+	Software: Es la parte que no podemos tocar físicamente de un equipo computacional, son programas, códigos en diferentes lenguajes que pueden ejecutar instrucciones utilizando la memoria del equipo de cómputo.
+	Hardware: Es la parte que podemos ver y tocar, es la encargada de poder transmitir por medio de teclado, mouse, pantalla etc, una interacción con el usuario. 
+	Enfoque en software embebido
+	Es un código que se utiliza y diseña para controlar máquinas o dispositivos que ejecutan actividades puntuales o específicas, los cuales son considerados ordenadores convencionales. Estos equipos pueden ser electrodomésticos. 
+
+Investigar uso de Python en software embebido
+	Es utilizado para acelerar el desarrollo, automatizar y realizar pruebas para prototipar rápido. 
+	MicroPython/CircuitPython, gana terreno en microcontroladores y dispositivos IoT gracias a su sintaxis sencilla, gran ecosistema de bibliotecas y facilidad para interactuar con hardware.
+	MicroPython y CircuitPython: Son implementaciones de Python optimizadas para correr directamente en microcontroladores con recursos limitados, permitiendo interactuar con pines GPIO, I2C, SPI y UART de forma directa.
